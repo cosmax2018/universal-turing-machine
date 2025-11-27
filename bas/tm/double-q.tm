@@ -1,0 +1,24 @@
+'raddoppia il numero di simboli che trova su nastro
+1102
+11R2
+2003
+20R3
+3014
+30R4
+5115
+51L5
+6117
+61L7
+7117
+71L7
+2112
+21R2
+3113
+31R3
+4015
+40L5
+5006
+50L6
+6000
+7001
+70R1

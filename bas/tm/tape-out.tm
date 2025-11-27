@@ -1,0 +1,2 @@
+'nastro nello stato finale
+BBBBB0000BBBB111BBB00BB1B0

@@ -1,0 +1,2 @@
+'nastro nello stato iniziale
+AAAAA0000AAAA111AAA00AA1A0

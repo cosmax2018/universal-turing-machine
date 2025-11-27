@@ -1,0 +1,2 @@
+'nastro nello stato iniziale
+00000000011111111000000000
